@@ -1,0 +1,89 @@
+/* Gunakan font modern */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Container utama */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #FFC3A0, #FF9E9D); /* Background warna pastel */
+}
+
+/* Pop-up box (surat) */
+.popup {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 80%;
+    max-width: 600px;
+    animation: popupAnim 1s ease-out;
+}
+
+/* Header surat */
+h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Isi pesan surat */
+p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Tombol */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 40px;
+    background-color: #FF4D4D;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #FF2A2A;
+}
+
+/* Animasi pop-up */
+@keyframes popupAnim {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Responsif untuk perangkat kecil */
+@media (max-width: 600px) {
+    .popup {
+        padding: 20px 15px;
+        width: 90%;
+    }
+
+    .btn {
+        padding: 10px 30px;
+    }
+}
